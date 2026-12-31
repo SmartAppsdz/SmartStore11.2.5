@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SmartStore launcher foreground: storefront with awning and coin, drawn inside the 66dp adaptive safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Coin above the store -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,21 A7,7 0 1,1 53.99,21 Z" />
+    <path
+        android:fillColor="#B45309"
+        android:pathData="M54,24.5 A3.5,3.5 0 1,1 53.99,24.5 Z" />
+    <!-- Awning (emerald) with scalloped edge -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M32,34 L76,34 L80,46 L28,46 Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M28,46 Q31,52 34,46 Q37,52 40,46 Q43,52 46,46 Q49,52 52,46 Q55,52 58,46 Q61,52 64,46 Q67,52 70,46 Q73,52 76,46 Q79,52 82,46 L80,46 Z" />
+    <!-- Store body (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,46 L72,46 L72,74 L36,74 Z" />
+    <!-- Windows and door (navy cut-outs) -->
+    <path
+        android:fillColor="#142B4B"
+        android:pathData="M41,54 L49,54 L49,62 L41,62 Z" />
+    <path
+        android:fillColor="#142B4B"
+        android:pathData="M59,54 L67,54 L67,62 L59,62 Z" />
+    <path
+        android:fillColor="#142B4B"
+        android:pathData="M50,60 L58,60 L58,74 L50,74 Z" />
+</vector>
